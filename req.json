@@ -1,0 +1,4 @@
+{
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\nusing namespace std;\n\nint main() {\n    // Your code starts here\n    int n;\n    cin >> n;\n    vector<int> arr(n);\n    for (int i = 0; i < n; i++) {\n        cin >> arr[i];\n    }\n    long long sum = 0;\n    for (int x : arr) {\n        sum += x;\n    }\n    cout << \"Sum = \" << sum << \"\\n\";\n    return 0;\n}",
+  "language": "cpp"
+}

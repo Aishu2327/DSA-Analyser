@@ -1,0 +1,19 @@
+/* Tailwind (optional). If you use Tailwind, keep these. If not using Tailwind, you can remove and rely on plain CSS.   
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// Minor tweaks that look fine even without Tailwind present 
+html, body, #root {
+  height: 100%;
+}
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: sans-serif;
+  background-color: #f9fafb; /* light gray */
+}

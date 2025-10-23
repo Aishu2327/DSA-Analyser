@@ -1,0 +1,90 @@
+/* Main Upload Form */
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: #111; /* dark background */
+  min-height: 100vh; /* fill full page */
+  width: 100%;
+  box-sizing: border-box;
+  color: #fff;
+}
+
+/* Generic Form Field Wrapper */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Labels */
+.label,
+.form-label {
+  font-weight: 500;
+  font-size: 14px;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  color: #ddd; /* lighter gray for dark mode */
+}
+
+/* Inputs, Selects, Textareas */
+.input-field,
+.select-dropdown,
+.select-like {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #444;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #1e1e1e; /* black box */
+  font-family: inherit;
+  color: #fff;
+  transition: border-color 0.2s;
+}
+
+.input-field:focus,
+.select-dropdown:focus,
+.select-like:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* Code Editor */
+.code-editor {
+  width: 100%;
+  min-height: 300px;
+  height: 500px; /* bigger editor space */
+  padding: 12px;
+  font-size: 14px;
+  font-family: "Fira Code", monospace;
+  line-height: 1.5;
+  background-color: #1e1e1e; /* black box */
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 10px;
+  resize: vertical; /* allow user resizing */
+  transition: border-color 0.2s;
+}
+
+.code-editor:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* Run Button */
+.run-btn {
+  padding: 12px;
+  background-color: #6366f1;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.run-btn:hover {
+  background-color: #4f46e5;
+}

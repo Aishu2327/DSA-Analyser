@@ -1,0 +1,21 @@
+.button {
+    background-color: #4c51bf;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.button:hover:not(:disabled) {
+    background-color: #3a41a3;
+    transform: translateY(-2px);
+}
+
+.button:disabled {
+    background-color: #a0aec0;
+    cursor: not-allowed;
+}
